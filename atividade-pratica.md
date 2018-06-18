@@ -1,7 +1,7 @@
 # Aula prática
 
 Desenvolva uma aplicação que realize as operações de CRUD para a entidade `Album` e `Banda`. 
-A funcionalidade precisa estar disponível com UI (interface para o usuário).
+A funcionalidade precisa estar disponível com UI (interface para o usuário) com um template usável.
 As demais informações podem ser inseridas via `script sql`.
 
 ```java
